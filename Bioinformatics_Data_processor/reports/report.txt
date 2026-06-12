@@ -1,0 +1,29 @@
+BIOINFORMATICS DATA PROCESSOR — REPORT
+============================================================
+
+SEQUENCES PARSED
+----------------------------------------
+  Seq1_Human_BRCA1  |  DNA  |  120 bp
+  Seq2_Mouse_BRCA1  |  DNA  |  120 bp
+  Seq3_Chimp_BRCA1  |  DNA  |  120 bp
+
+GC CONTENT
+----------------------------------------
+  Seq1_Human_BRCA1: 53.33%
+  Seq2_Mouse_BRCA1: 53.33%
+  Seq3_Chimp_BRCA1: 53.33%
+
+ALIGNMENT (first two DNA sequences)
+----------------------------------------
+  Score: 76  Identity: 97.5%
+  ATGCGATCGATCGATCGGCATCGATCGATCGTAGCTAGCTAGCTAGCGATCGATCGATCGGCATCGATCGATCGTAGCTA
+  ||||||||||||||.|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||.|||||
+  ATGCGATCGATCGAACGGCATCGATCGATCGTAGCTAGCTAGCTAGCGATCGATCGATCGGCATCGATCGATCGAAGCTA
+
+MUTATION ANALYSIS
+----------------------------------------
+  Total mutations: 2
+  Ti/Tv ratio    : 0.0
+
+============================================================
+END OF REPORT
